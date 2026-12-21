@@ -144,7 +144,7 @@ tzdata==2026.2
 urllib3==2.7.0
 wandb==0.25.0
 websockets==16.0
-Werkzeug==3.1.8
+Werkzeug==3.1.9
 wrapt==2.2.2
 xxhash==3.8.0
 yarl==1.24.2
